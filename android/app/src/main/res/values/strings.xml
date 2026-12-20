@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Pul Qal\'a</string>
+    <string name="title_activity_main">Pul Qal\'a</string>
+    <string name="package_name">uz.yakhyodev.pulqala</string>
+    <string name="custom_url_scheme">uz.yakhyodev.pulqala</string>
+</resources>
